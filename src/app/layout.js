@@ -22,6 +22,7 @@ import StoreProvider from "../components/StoreProvider";
 import ScrollToTopButton from "../components/ScrollToTopButton";
 import Footer from "@/components/Footer";
 import AutoScrollProvider from "@/contexts/AutoScrollContext";
+import NavigationProvider from "@/contexts/NavigationContext";
 export const viewport = {
   colorScheme: "dark",
 };
@@ -35,12 +36,14 @@ export default function RootLayout({ children }) {
       <body className="min-h-full flex flex-col">
         <StoreProvider>
           <AutoScrollProvider>
-            <Header />
-            <main className=" px-12">
-              {children}
-              <ScrollToTopButton />
-            </main>
-            <Footer />
+            <NavigationProvider>
+              <Header />
+              <main className=" px-12">
+                {children}
+                <ScrollToTopButton />
+              </main>
+              <Footer />
+            </NavigationProvider>
           </AutoScrollProvider>
         </StoreProvider>
       </body>

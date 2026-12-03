@@ -1,11 +1,15 @@
 "use client";
+import { useNavigation } from "@/contexts/NavigationContext.jsx";
 import { PrimaryButton, OutlineButton } from "./Button.jsx";
 import features from "./features.json";
 import { useEffect, useState } from "react";
 const featuresLength = features.length;
 function Hero() {
   return (
-    <section id="hero" className="flex scroll-m-22 justify-between flex-col lg:flex-row">
+    <section
+      id="hero"
+      className="flex scroll-m-22 justify-between flex-col lg:flex-row"
+    >
       <About />
       <Features />
     </section>
@@ -14,6 +18,7 @@ function Hero() {
 export default Hero;
 
 function About() {
+  const { isProgrammaticScrollRef, setActiveSection } = useNavigation();
   return (
     <div className="flex flex-col mt-18 gap-2 ">
       <h1 className="text-[64px] font-bold leading-18">Abdelrahman</h1>
@@ -25,8 +30,10 @@ function About() {
       </p>
       <div className="flex mt-10 gap-5">
         <PrimaryButton
-        className="px-8.5"
+          className="px-8.5"
           onClick={() => {
+            isProgrammaticScrollRef.current = true;
+            setActiveSection("projects-section");
             document.getElementById("projects-section").scrollIntoView({
               behavior: "smooth",
               block: "start",

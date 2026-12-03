@@ -1,22 +1,31 @@
-"use client"
-import { useEffect, useState } from "react";
+"use client";
+import { usePathname } from "next/navigation";
+import { useEffect, useState, useRef } from "react";
 
 export function useActiveSection(sectionIds) {
+  const path = usePathname();
   const [activeSection, setActiveSection] = useState("");
+  const percentages = useRef({});
 
   useEffect(() => {
+    const thresholds = Array.from({ length: 101 }, (_, i) => i / 100);
     const options = {
       root: null,
       rootMargin: "0px 0px 0px 0px",
-      threshold: 0.2,
+      threshold: thresholds,
     };
 
     const handleIntersect = (entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          setActiveSection(entry.target.id);
-        }
+        percentages.current[entry.target.id] = Math.round(
+          entry.intersectionRatio * 100,
+        );
       });
+      setActiveSection(
+        Object.keys(percentages.current).reduce((a, b) =>
+          percentages.current[a] > percentages.current[b] ? a : b,
+        ),
+      );
     };
 
     const observer = new IntersectionObserver(handleIntersect, options);
@@ -29,14 +38,10 @@ export function useActiveSection(sectionIds) {
     });
 
     return () => {
-      sectionIds.forEach((id) => {
-        const element = document.getElementById(id);
-        if (element) {
-          observer.unobserve(element);
-        }
-      });
+      observer.disconnect();
+      percentages.current = {};
     };
-  }, [sectionIds]);
+  }, [path]);
 
-  return activeSection;
+  return activeSection || "hero";
 }

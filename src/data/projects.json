@@ -1,5 +1,3 @@
-
-
 [
   {
     "id": 1,
@@ -17,5 +15,27 @@
     ],
     "liveUrl": "https://your-ecommerce-demo.vercel.app",
     "githubUrl": "https://github.com/yourusername/ecommerce-platform"
+  },
+  {
+    "id": 2,
+    "slug": "aurex-news",
+    "title": "Aurex News",
+    "description": "A fast, SEO-friendly, and accessible News SPA built with Vanilla JavaScript, featuring seamless browser history and custom JSON data integration.",
+    "imgUrl": "/aurex.png",
+    "imgAlt": "Modern E-Commerce Platform storefront and product management preview",
+    "technologies": ["HTML", "CSS", "JavaScript", "Vite"],
+    "liveUrl": "https://abdelrahmanmohamed23.github.io/aurex-news-project/",
+    "githubUrl": "https://github.com/abdelrahmanmohamed23/aurex-news-project"
+  },
+  {
+    "id": 3,
+    "slug": "virella-homes",
+    "title": " Virella Homes",
+    "description": "Real estate villas website with responsive UI, ARIA accessibility, SEO considerations, and performance optimizations with Vanilla JavaScript.",
+    "imgUrl": "/virella.png",
+    "imgAlt": "Modern E-Commerce Platform storefront and product management preview",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "liveUrl": "https://abdelrahmanmohamed23.github.io/Virella-Homes-Project/",
+    "githubUrl": "https://github.com/abdelrahmanmohamed23/Virella-Homes-Project"
   }
 ]

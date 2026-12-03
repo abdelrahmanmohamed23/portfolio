@@ -36,19 +36,20 @@ function Technologies({ refs }) {
         <p className="text-primary font-semibold">Technologies</p>
         {technologiesLength > INITIAL_VISIBLE_TECHNOLOGIES_COUNT && (
           <OutlineButton
+          href="/technologies"
             className="row-span-2 self-center"
             Icon={ArrowUpRight}
             clickHandler={() => {
-              if (
-                visibleTechnologiesCount > INITIAL_VISIBLE_TECHNOLOGIES_COUNT
-              ) {
-                setVisibleTechnologiesCount(INITIAL_VISIBLE_TECHNOLOGIES_COUNT);
-                return setNewTechnologiesCardsState({
-                  translateValue: -16,
-                  opacityValue: 0,
-                });
-              }
-              setVisibleTechnologiesCount(technologiesLength);
+              // if (
+              //   visibleTechnologiesCount > INITIAL_VISIBLE_TECHNOLOGIES_COUNT
+              // ) {
+              //   setVisibleTechnologiesCount(INITIAL_VISIBLE_TECHNOLOGIES_COUNT);
+              //   return setNewTechnologiesCardsState({
+              //     translateValue: -16,
+              //     opacityValue: 0,
+              //   });
+              // }
+              // setVisibleTechnologiesCount(technologiesLength);
             }}
           >
             {visibleTechnologiesCount > INITIAL_VISIBLE_TECHNOLOGIES_COUNT

@@ -46,7 +46,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer id="contact" className="w-full mt-8 mb-8  px-12">
+    <footer id="contact" className="w-full mt-8 mb-[calc(2rem+80.6667px)] md:mb-8   px-12  scroll-m-22">
       <div className="relative rounded-2xl bg-[#0D0E12] border border-white/10 px-8 pt-8 pb-2 overflow-hidden shadow-2xl">
      
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
