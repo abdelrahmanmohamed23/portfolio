@@ -30,38 +30,16 @@ function Technologies({ refs }) {
       ref={(element) => {
         addSection("technologies", element);
       }}
-      className="flex flex-col gap-4 border border-white/10 py-4 px-4 mt-15 rounded-2xl scroll-mt-22"
+      className="grid md:grid-cols-2 grid-cols-1  gap-4 border border-white/10 py-4 px-4 mt-15 rounded-2xl scroll-mt-22"
     >
-      <div className="grid grid-cols-[1fr_auto] grid-rows-2">
+      <div>
         <p className="text-primary font-semibold">Technologies</p>
-        {technologiesLength > INITIAL_VISIBLE_TECHNOLOGIES_COUNT && (
-          <OutlineButton
-          href="/technologies"
-            className="row-span-2 self-center"
-            Icon={ArrowUpRight}
-            clickHandler={() => {
-              // if (
-              //   visibleTechnologiesCount > INITIAL_VISIBLE_TECHNOLOGIES_COUNT
-              // ) {
-              //   setVisibleTechnologiesCount(INITIAL_VISIBLE_TECHNOLOGIES_COUNT);
-              //   return setNewTechnologiesCardsState({
-              //     translateValue: -16,
-              //     opacityValue: 0,
-              //   });
-              // }
-              // setVisibleTechnologiesCount(technologiesLength);
-            }}
-          >
-            {visibleTechnologiesCount > INITIAL_VISIBLE_TECHNOLOGIES_COUNT
-              ? "Show less"
-              : "View all technologies"}
-          </OutlineButton>
-        )}
+     
         <h3 className="text-2xl font-semibold">
           Technologies <span className="text-primary">I work with</span>
         </h3>
       </div>
-      <div className="grid grid-cols-[repeat(auto-fit,minmax(130px,1fr))] auto-rows-30 justify-between gap-2">
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(130px,1fr))] auto-rows-30 justify-between gap-2 md:col-span-2 md:order-1">
         {technologies
           .slice(0, visibleTechnologiesCount)
           .map((element, index) => (
@@ -93,6 +71,25 @@ function Technologies({ refs }) {
             </div>
           ))}
       </div>
+      <OutlineButton
+            href="/technologies"
+            className=" justify-self-center md:justify-self-end self-center"
+            Icon={ArrowUpRight}
+            clickHandler={() => {
+              // if (
+              //   visibleTechnologiesCount > INITIAL_VISIBLE_TECHNOLOGIES_COUNT
+              // ) {
+              //   setVisibleTechnologiesCount(INITIAL_VISIBLE_TECHNOLOGIES_COUNT);
+              //   return setNewTechnologiesCardsState({
+              //     translateValue: -16,
+              //     opacityValue: 0,
+              //   });
+              // }
+              // setVisibleTechnologiesCount(technologiesLength);
+            }}
+          >
+            View all technologies
+          </OutlineButton>
     </section>
   );
 }

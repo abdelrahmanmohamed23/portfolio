@@ -59,7 +59,7 @@ function Header() {
   }, []);
 
   return (
-    <header className="h-22 flex items-center justify-between px-12 z-50 sticky top-0 bg-background">
+    <header className="h-22 flex items-center justify-between px-8 sm:px-12 z-50 sticky top-0 bg-background">
       <Link scroll={false} href="/">
         <img
           className="h-16 hover:scale-105   transition-all duration-300 "
@@ -67,10 +67,10 @@ function Header() {
           alt=""
         />
       </Link>
-      <nav className="fixed md:static bottom-0 left-0 right-0 px-8 md:px-0 bg-background border border-white/10 md:border-none">
+      <nav className="fixed md:static bottom-0 left-0 right-0 sm:px-12 md:px-0 bg-background border border-white/10 md:border-none">
         <ul
           ref={parentRef}
-          className="flex justify-between md:gap-12 relative "
+          className="grid grid-cols-[repeat(4,minmax(0,108px))] justify-between md:flex md:gap-12 relative"
         >
           {navigationItems.map(({ label, href, sectionId, Icon }, index) => {
             const isFirstLink = index === 0;
@@ -95,7 +95,7 @@ function Header() {
                   }}
                   href={href}
                   className={twMerge(
-                    `relative  md:font-semibold py-4 w-21 flex flex-col text-sm md:text-base gap-1 items-center border-t md:border-transparent md:text-text   border-transparent`,
+                    `relative  md:font-semibold py-4 flex  flex-col text-xs sm:text-sm md:text-base gap-1 items-center border-t md:border-transparent md:text-text   border-transparent`,
                     activeSection === sectionId &&
                       "border-primary  text-primary",
                   )}

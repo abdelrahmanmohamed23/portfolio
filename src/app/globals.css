@@ -105,6 +105,9 @@
   }
 }
 
+html {
+  font-size: clamp(87.5%, 0.8vw + 0.5rem, 112.5%);
+}
 body {
   background: var(--color-background);
   color: var(--color-text);

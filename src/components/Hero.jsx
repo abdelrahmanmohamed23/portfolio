@@ -8,7 +8,7 @@ function Hero() {
   return (
     <section
       id="hero"
-      className="flex scroll-m-22 justify-between flex-col lg:flex-row"
+      className="flex scroll-m-22 justify-between flex-col min-[980px]:flex-row"
     >
       <About />
       <Features />
@@ -20,17 +20,36 @@ export default Hero;
 function About() {
   const { isProgrammaticScrollRef, setActiveSection } = useNavigation();
   return (
-    <div className="flex flex-col mt-18 gap-2 ">
-      <h1 className="text-[64px] font-bold leading-18">Abdelrahman</h1>
-      <h2 className="text-5xl font-semibold text-primary">
-        Full Stack Develpor
+    <div className="flex flex-col mt-12 md:mt-18 gap-2 ">
+      <h1
+        className="
+    text-[clamp(38px,12vw,100px)]
+    min-[980px]:text-[64px]!
+    font-bold
+    leading-[1.05]
+    tracking-[-0.045em]
+  "
+      >
+        Abdelrahman
+      </h1>
+      <h2
+        className="
+    text-[clamp(26px,8vw,64px)]
+    min-[980px]:text-5xl!
+    font-semibold
+    text-primary
+    leading-[1.1]
+    tracking-[-0.035em]
+  "
+      >
+        Full Stack Developer
       </h2>
       <p className="text-text-secondary">
         i build secure scaluble high performacne work
       </p>
-      <div className="flex mt-10 gap-5">
+      <div className="flex flex-col w-full sm:w-auto sm:flex-row mt-10 gap-5">
         <PrimaryButton
-          className="px-8.5"
+          className="px-8.5 justify-center"
           onClick={() => {
             isProgrammaticScrollRef.current = true;
             setActiveSection("projects-section");
@@ -42,7 +61,9 @@ function About() {
         >
           View my work
         </PrimaryButton>
-        <OutlineButton className="px-8">Download CV</OutlineButton>
+        <OutlineButton className="px-8 justify-center">
+          Download CV
+        </OutlineButton>
       </div>
       <p className="before:bg-status-available relative text-xs mt-13  before:content-[''] before:absolute before:-left-5 ml-5  before:top-1/2 before:-translate-y-1/2  before:h-3 before:w-3 before:bg-active before:rounded-full">
         Available for work
@@ -86,9 +107,9 @@ function Features() {
   }
 
   return (
-    <div className="col-start-8 w-[350px] h-[400px] mt-13 mr-20 perspective-distant">
+    <div className="col-start-8 w-full max-w-87.5 self-center sm:w-[350px]  min-h-100 mt-13 xl:mr-20 perspective-distant">
       <div
-        className="relative w-full h-full transform-3d transition-transform duration-800"
+        className="relative w-full h-full transform-3d transition-transform duration-800 grid grid-cols-1"
         style={{ transform: `rotateY(${featuresState.rotationValue}deg)` }}
       >
         <FeatureCard
@@ -106,12 +127,12 @@ function Features() {
         {/* bg-[rgba(168,85,247,0.55)] */}
         {/* {shadow-[0_0_12px_#a855f7,0_0_30px_rgba(168,85,247,.65),0_0_70px_rgba(168,85,247,.35),0_35px_90px_rgba(0,0,0,.6)]} */}
         <div
-          className="backface-hidden w-2 left-[171px]  h-full bg-primary   absolute -rotate-y-90 -translate-x-[175px] shadow-[0_0_12px_#00D2FF,0_0_30px_rgba(0,210,255,.65),0_0_70px_rgba(0,210,255,.35),0_35px_90px_rgba(0,0,0,.6)]
+          className="backface-hidden w-2 left-0  h-full bg-primary   absolute -rotate-y-90 -translate-x-1/2 shadow-[0_0_12px_#00D2FF,0_0_30px_rgba(0,210,255,.65),0_0_70px_rgba(0,210,255,.35),0_35px_90px_rgba(0,0,0,.6)]
 "
         ></div>
         <div
-          className="backface-hidden w-2 left-[171px] shadow-[0_0_12px_#00D2FF,0_0_30px_rgba(0,210,255,.65),0_0_70px_rgba(0,210,255,.35),0_35px_90px_rgba(0,0,0,.6)]
-  h-full bg-primary  absolute rotate-y-90 translate-x-[175px]"
+          className="backface-hidden w-2 right-0 shadow-[0_0_12px_#00D2FF,0_0_30px_rgba(0,210,255,.65),0_0_70px_rgba(0,210,255,.35),0_35px_90px_rgba(0,0,0,.6)]
+  h-full bg-primary  absolute rotate-y-90 translate-x-1/2"
         ></div>
       </div>
     </div>
@@ -149,7 +170,7 @@ function FeatureCard({
       }}
       // shadow-[0_0_3px_rgba(168,85,247,1),0_0_25px_rgba(168,85,247,.6),0_0_60px_rgba(168,85,247,.45),0_0_120px_rgba(168,85,247,.25)]
       className={
-        "flex flex-col gap-4 px-6 pt-6 backface-hidden inset-0 absolute w-full h-full border  border-[#8b5cf680] bg-[linear-gradient(180deg,rgba(20,18,34,.95),rgba(9,10,16,.95))] shadow-[0_0_3px_rgba(0,210,255,1),0_0_25px_rgba(0,210,255,.6),0_0_60px_rgba(0,210,255,.45),0_0_120px_rgba(0,210,255,.25)] shadow-[0_0_3px_rgba(0,210,255,1),0_0_25px_rgba(0,210,255,.6),0_0_60px_rgba(0,210,255,.45),0_0_120px_rgba(0,210,255,.25)] " +
+        "flex flex-col gap-4 px-6 py-6 sm:pb-10 backface-hidden row-start-1 col-start-1 w-full  h-100  border  border-[#8b5cf680] bg-[linear-gradient(180deg,rgba(20,18,34,.95),rgba(9,10,16,.95))] shadow-[0_0_3px_rgba(0,210,255,1),0_0_25px_rgba(0,210,255,.6),0_0_60px_rgba(0,210,255,.45),0_0_120px_rgba(0,210,255,.25)] shadow-[0_0_3px_rgba(0,210,255,1),0_0_25px_rgba(0,210,255,.6),0_0_60px_rgba(0,210,255,.45),0_0_120px_rgba(0,210,255,.25)] " +
         (face === "back" ? "-translate-z-1 rotate-y-180" : "translate-z-1")
       }
     >
@@ -164,7 +185,7 @@ function FeatureCard({
       </svg>
       <h3 className="font-semibold text-2xl ">{feature.title}</h3>
       <p className="text-sm text-text-secondary">{feature.description}</p>
-      <div className="flex mt-12 justify-between">
+      <div className="flex mt-auto justify-between">
         <OutlineButton
           clickHandler={() => {
             rotateFeatures3D({ direction: "backward" });

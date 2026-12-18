@@ -34,11 +34,12 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <div className=" max-w-360 mx-auto">
         <StoreProvider>
           <AutoScrollProvider>
             <NavigationProvider>
               <Header />
-              <main className=" px-12">
+              <main className="px-8 sm:px-12">
                 {children}
                 <ScrollToTopButton />
               </main>
@@ -46,6 +47,8 @@ export default function RootLayout({ children }) {
             </NavigationProvider>
           </AutoScrollProvider>
         </StoreProvider>
+        </div>
+
       </body>
     </html>
   );

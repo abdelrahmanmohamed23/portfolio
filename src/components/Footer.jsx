@@ -46,12 +46,12 @@ export default function Footer() {
   ];
 
   return (
-    <footer id="contact" className="w-full mt-8 mb-[calc(2rem+80.6667px)] md:mb-8   px-12  scroll-m-22">
+    <footer id="contact" className="w-full mt-8 mb-[calc(2rem+80.6667px)] md:mb-8  px-8 sm:px-12  scroll-m-22">
       <div className="relative rounded-2xl bg-[#0D0E12] border border-white/10 px-8 pt-8 pb-2 overflow-hidden shadow-2xl">
      
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
          
-          <div className="lg:col-span-4 flex flex-col items-start gap-3">
+          <div className="lg:col-span-4 flex flex-col items-start">
             <span className=" font-semibold text-primary uppercase">
               Let&apos;s Work Together
             </span>
@@ -65,7 +65,7 @@ export default function Footer() {
             <PrimaryButton
               href="mailto:heillo@abdelrahman.dev"
               Icon={ArrowUpRight}
-              className="py-1"
+              className="py-1 mt-4"
             >
               Get In Touch
             </PrimaryButton>
@@ -112,7 +112,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className=" text-center">
+        <div className=" text-center mt-4 mb-2 md:mb-0">
           <p className="text-xs text-zinc-500">
             © {new Date().getFullYear()} Abdelrahman. All rights reserved.
           </p>
