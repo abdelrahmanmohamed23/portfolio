@@ -1,5 +1,6 @@
 
 import ProjectsPage from "@/features/projects/components/ProjectsPage";
+import { Suspense } from "react";
 
 export const metadata = {
   title: "Projects | Abdelrahman",
@@ -9,5 +10,5 @@ export const metadata = {
 export default async function ProjectsRoute() {
   
 
-  return <ProjectsPage />;
+  return <Suspense><ProjectsPage/></Suspense>;
 }

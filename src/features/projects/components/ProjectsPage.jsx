@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useState } from "react";
+import {useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 
 import {
@@ -89,7 +89,7 @@ export default function ProjectsPage() {
   }
 
   return (
-    <Suspense>
+ 
       <section
         id="projects-section"
         className="min-h-screen w-full pt-16 sm:pt-20"
@@ -246,6 +246,6 @@ export default function ProjectsPage() {
           )}
         </div>
       </section>
-    </Suspense>
+   
   );
 }
