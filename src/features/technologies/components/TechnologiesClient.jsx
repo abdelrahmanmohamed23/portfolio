@@ -5,7 +5,7 @@ import TechnologiesFilters from "@/features/technologies/components/Technologies
 
 import EmptyState from "@/components/EmptyState";
 import TechnologiesSearch from "@/features/technologies/components/TechnologiesSearch";
-import technologies from "@/features/technologies/data/technologies.data";
+import technologies from "@/features/technologies/data/technologies";
 
 import Fuse from "fuse.js";
 import { useState } from "react";

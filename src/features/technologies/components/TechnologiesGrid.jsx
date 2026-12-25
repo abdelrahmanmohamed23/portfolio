@@ -1,15 +1,19 @@
 "use client";
 
-export default function TechnologiesGrid({technologies}) {
+import Link from "next/link";
+
+export default function TechnologiesGrid({ technologies }) {
+  console.log(technologies)
   return (
     <div className="grid grid-cols-[repeat(auto-fill,minmax(130px,1fr))] auto-rows-30 justify-between gap-2 md:col-span-2 md:order-1">
       {technologies.map((element, index) => (
-        <div
+        <Link
+          href={`/projects?technology=${element.slug}`}
           key={index}
           className="flex flex-col items-center justify-center border-white/10 border transition-[opacity, transform] duration-1500 ease-out  rounded-lg gap-2"
-        
         >
-          <svg
+          <div   className="w-16 h-16 " >{element.icon}</div>
+          {/* <svg
             {...element.icon.props}
             className="w-16 h-16 "
             style={
@@ -19,9 +23,9 @@ export default function TechnologiesGrid({technologies}) {
             }
           >
             {element.icon.children}
-          </svg>
+          </svg> */}
           <p className="">{element.name}</p>
-        </div>
+        </Link>
       ))}
     </div>
   );

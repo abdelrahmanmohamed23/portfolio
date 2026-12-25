@@ -1,5 +1,32 @@
 @import "tailwindcss";
 
+
+
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 9999px;
+}
+
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #00d2ff; 
+  border-radius: 9999px; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #00b8e6;
+}
+
+
+.custom-scrollbar::-webkit-scrollbar-button {
+  display: none;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;

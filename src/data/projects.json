@@ -7,11 +7,12 @@
     "imgUrl": "/logo.png",
     "imgAlt": "Modern E-Commerce Platform storefront and product management preview",
     "technologies": [
-      "Next.js",
-      "Tailwind CSS",
-      "Prisma",
-      "PostgreSQL",
-      "NextAuth.js"
+      "next-js",
+      "tailwind-css",
+      "prisma",
+      "postgresql",
+      "nextauth-js",
+      "react"
     ],
     "liveUrl": "https://your-ecommerce-demo.vercel.app",
     "githubUrl": "https://github.com/yourusername/ecommerce-platform"
@@ -23,7 +24,7 @@
     "description": "A fast, SEO-friendly, and accessible News SPA built with Vanilla JavaScript, featuring seamless browser history and custom JSON data integration.",
     "imgUrl": "/aurex.png",
     "imgAlt": "Modern E-Commerce Platform storefront and product management preview",
-    "technologies": ["HTML", "CSS", "JavaScript", "Vite"],
+    "technologies": ["html", "css", "javascript", "vite"],
     "liveUrl": "https://abdelrahmanmohamed23.github.io/aurex-news-project/",
     "githubUrl": "https://github.com/abdelrahmanmohamed23/aurex-news-project"
   },
@@ -34,7 +35,7 @@
     "description": "Real estate villas website with responsive UI, ARIA accessibility, SEO considerations, and performance optimizations with Vanilla JavaScript.",
     "imgUrl": "/virella.png",
     "imgAlt": "Modern E-Commerce Platform storefront and product management preview",
-    "technologies": ["HTML", "CSS", "JavaScript"],
+    "technologies": ["html", "css", "javascript"],
     "liveUrl": "https://abdelrahmanmohamed23.github.io/Virella-Homes-Project/",
     "githubUrl": "https://github.com/abdelrahmanmohamed23/Virella-Homes-Project"
   }
