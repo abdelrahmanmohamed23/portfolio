@@ -23,6 +23,7 @@
     "title": "Aurex News",
     "description": "A fast, SEO-friendly, and accessible News SPA built with Vanilla JavaScript, featuring seamless browser history and custom JSON data integration.",
     "imgUrl": "/aurex.png",
+    "projectImgUrl": "/projects/Aurex%20Responsive%20News%20Device%20Showcase.png",
     "imgAlt": "Modern E-Commerce Platform storefront and product management preview",
     "technologies": ["html", "css", "javascript", "vite"],
     "liveUrl": "https://abdelrahmanmohamed23.github.io/aurex-news-project/",

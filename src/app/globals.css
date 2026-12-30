@@ -1,6 +1,35 @@
 @import "tailwindcss";
 
+@property --num {
+  syntax: "<integer>";
+  initial-value: 0;
+  inherits: false;
+}
 
+.counter {
+  font-variant-numeric: tabular-nums;
+  counter-reset: num var(--num);
+}
+
+.counter::before {
+  content: counter(num);
+}
+
+/* للكروت اللي فيها كسر عشري زي 0.7s */
+.counter.decimal::before {
+  content: "0." counter(num);
+}
+
+/* الكلاس اللي بيشغل الحركة لما العنصر يظهر */
+.counter.animate {
+  animation: countUp 2.5s  cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes countUp {
+  to {
+    --num: var(--target);
+  }
+}
 
 
 .custom-scrollbar::-webkit-scrollbar {
