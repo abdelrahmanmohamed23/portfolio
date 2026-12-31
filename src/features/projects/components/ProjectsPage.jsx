@@ -95,7 +95,7 @@ export default function ProjectsPage({ searchParams }) {
   return (
     <section
       id="projects-section"
-      className="min-h-screen w-full pt-16 sm:pt-20"
+      className="min-h-screen w-full pt-16 sm:pt-20 scroll-m-22"
     >
       <div className="mx-auto w-full max-w-7xl">
         {/* Page Header */}

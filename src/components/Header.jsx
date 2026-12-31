@@ -1,14 +1,16 @@
 "use client";
 import { useState, useRef, useLayoutEffect, useEffect } from "react";
-import { navigationItems } from "@/constants/navigationItems";
+// import { navigationItems } from "@/constants/navigationItems";
 import Link from "next/link";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { twMerge } from "tailwind-merge";
 import { useNavigation } from "@/contexts/NavigationContext";
 import useInitialActiveSection from "@/hooks/useInitialActiveSection";
 import { usePathname } from "next/navigation";
+import useNavigationItems from "@/hooks/useNavigationItems";
 
 function Header() {
+  const navigationItems = useNavigationItems();
   const { activeSection, isProgrammaticScrollRef, setActiveSection } =
     useNavigation();
 
@@ -130,17 +132,20 @@ function handleNavLinkClick({
   path,
   setActiveSection,
 }) {
-  if (path === "/") {
+  const element = document.getElementById(sectionId);
+  if (element !== null) {
     event.preventDefault();
     document.getElementById(sectionId).scrollIntoView({
       behavior: "smooth",
       block: "start",
     });
-
     isProgrammaticScrollRef.current = true;
   }
-  setActiveSection(sectionId);
 
+  // if (path === "/" || sectionId === "contact") {
+
+  // }
+  setActiveSection(sectionId);
 }
 function getNavIndicatorOffset({ parentStart, linkStart, linkSize }) {
   const distanceBetweenParentAndChild = linkStart - parentStart;

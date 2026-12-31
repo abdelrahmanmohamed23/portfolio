@@ -212,7 +212,7 @@ async function ProjectPage({ params }) {
         </div>
       </div> */
 
-    <main className="min-h-screen bg-[#04070D] text-white font-sans  ">
+    <main  id="projects-section" className="min-h-screen bg-[#04070D] text-white font-sans  scroll-m-22">
       <div className="max-w-6xl mx-auto  pt-10">
         {/* Back Button */}
         <Link

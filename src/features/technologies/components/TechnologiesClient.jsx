@@ -30,7 +30,7 @@ export default function TechnologiesClient() {
         });
 
   return (
-    <section id="technologies-section" className="pt-12 md:pt-16">
+    <section id="technologies-section" className="pt-12 md:pt-16 scroll-m-22">
       {/* Header */}
       <div className="mb-10">
         <div className="flex items-center gap-2 text-primary font-semibold mb-3">
